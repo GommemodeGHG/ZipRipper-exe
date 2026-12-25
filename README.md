@@ -1,4 +1,4 @@
-# ZipRipper - A CMD script to crack password protected ZIP, RAR, 7z, and PDF files, using JohnTheRipper
+# ZipRipper - A exe script to crack password protected ZIP, RAR, 7z, and PDF files, using JohnTheRipper
 
 <p align="center">
 <img src="https://github.com/illsk1lls/ZipRipper/blob/main/.resources/README.png?raw=true"><br>
