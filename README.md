@@ -6,7 +6,7 @@
 </p>
 
 **Credit To:**<br>
-original zip ripper - <a href[https://github.com/illsk1lls/ZipRipper](https://github.com/illsk1lls/ZipRipper)">[https://github.com/illsk1lls/ZipRipper](https://github.com/illsk1lls/ZipRipper)](https://github.com/illsk1lls/ZipRipper)</a><br>
+original zip ripper - https://github.com/illsk1lls/ZipRipper
 JohnTheRipper - <a href="https://github.com/openwall/john">https://github.com/openwall/john</a><br>
 cyclone_hk Wordlist(Hosted by Weakpass) - <a href="https://github.com/cyclone-github/wordlist">https://github.com/cyclone-github/wordlist</a><br>
 7zip - <a href="https://www.7-zip.org/">https://www.7-zip.org/</a><br>
