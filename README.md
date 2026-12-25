@@ -14,7 +14,7 @@ StrawberryPerl(Portable) - <a href="https://strawberryperl.com/releases.html">ht
 
 **<p align="center">Instructions:**</p>
 
-**<p align="center">1.) Double-click the script, and click the Start button to begin**</p>
+**<p align="center">1.) Double-click the exe, and click the Start button to begin**</p>
 
 **<p align="center">2.) Choose a password protected ZIP, RAR, 7z, or PDF file**</p>
 
